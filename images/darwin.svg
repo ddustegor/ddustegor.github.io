@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 246" fill="none">
+  <title>Drinking water network beneath a Dutch town</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#acdafa"/><stop offset="1" stop-color="#effaff"/>
+    </linearGradient>
+    <linearGradient id="water" x2="1" y2=".3">
+      <stop stop-color="#164779"/><stop offset="1" stop-color="#388bc0"/>
+    </linearGradient>
+    <pattern id="windows" width="13" height="19" patternUnits="userSpaceOnUse">
+      <rect x="3" width="6" height="11" fill="#ecfaff"/>
+    </pattern>
+    <g id="house">
+      <path d="M0 0v-68l22-22 22 22V0" fill="currentColor"/>
+      <path d="M-1-67l23-24 23 24" stroke="#154672" stroke-width="4"/>
+      <path d="M7-58h30M7-38h30M7-18h30" stroke="#effaff" stroke-width="11" stroke-dasharray="6 6"/>
+      <path d="M19-8h7M19-71h7" stroke="#c1e6f4" stroke-width="10"/>
+      <path d="M19 0v-17h7V0" fill="#113f65"/>
+    </g>
+    <g id="tree">
+      <path d="M0-69c-16 0-28 46-9 51a26 26 0 0 0 18 0c18-6 7-51-9-51" fill="currentColor"/>
+      <path d="M0 0v-48m0 18 9-9M0-23l-9-10" stroke="#154972" stroke-width="2.5"/>
+    </g>
+    <g id="node"><circle r="7" fill="#1d5e91" stroke="#d6ffff" stroke-width="3"/><circle r="2" fill="#a5fffc"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v183H0z"/>
+  <circle cx="442" cy="79" r="44" fill="#ffdd94"/>
+  <path d="M0 57h133m-61 8h90m-143 9h55m236-30h80m-12 8h40m59 22h122m-68 9h69" stroke="white" opacity=".8" stroke-linecap="round" stroke-width="3"/>
+  <path d="M0 147l28-28 16 19 29-34 25 22 15-12 24 11 19-16 27 16 13-27 34 9 23 14 29-11 20 19 29-23 27 16 24-37 23 36 51 9 41-29 31 16 29-24 56 33v47H0" fill="#97c9e2"/>
+  <path d="M325 59q8-2 12 6 3-9 11-10m4 20q6-2 9 4 2-7 9-8M134 30q6-1 10 5 1-7 9-9" stroke="#34668a" stroke-linecap="round" stroke-width="2"/>
+  <g transform="translate(398 161)">
+    <path d="M-14 0v-64h28V0M-10-64v-29h20v29M-6-93v-13h12v13" fill="#467fab"/>
+    <path d="M0-133v12m-7 14 7-14 7 14ZM-12-93l6-9H6l6 9ZM-16-64l6-7h20l6 7Z" stroke="#23557c" stroke-width="2" fill="#23557c"/>
+    <circle cy="-51" r="7" fill="#ffdd94"/><path d="M0-56v5l4 2M-5-86v10M5-86v10" stroke="#23557c" stroke-width="2"/>
+  </g>
+  <path d="M0 133H34V97l21-17 19 18v12h29v32h29v-38h42v40h68v-34h32V90l21-15 17 20v33h55v-17h50v26h68V94h49v41h66v43H0" fill="#649ec8"/>
+  <path d="M38 102h31v55H38zm96 6h33v47h-33zm144-9h29v39h-29zm210 1h43v64h-43z" fill="url(#windows)"/>
+  <!-- Elevated water reservoir and its supports -->
+  <g transform="translate(214 0)">
+    <path d="M-27 86l-13 85H40L27 86Z" fill="#bce2ef"/>
+    <path d="M10 86l3 85H40L27 86Z" fill="#76b3da"/>
+    <path d="M-29 83l-12 88M-10 91l-4 80M10 91l4 80M29 83l12 88M-36 125h72M-39 161h78" stroke="#204c78" stroke-width="6"/>
+    <path d="M-49 50Q0 6 49 50v26q-1 9-21 17h-56q-20-8-21-17z" fill="#1d537d"/>
+    <path d="M-48 51h96v23h-96z" fill="#effaff"/>
+    <path d="M16 51h32v23H16z" fill="#8fc2df"/>
+    <path d="M-49 62h98" stroke="#3279a9" stroke-width="11" stroke-dasharray="3 7"/>
+    <path d="M-53 50H53M-51 76H51M-31 93h62" stroke="#153c65" stroke-width="4"/>
+    <path d="M0 28V12M-8 29h16" stroke="#1b5178" stroke-width="3"/>
+  </g>
+  <g transform="translate(0 174)">
+    <use href="#house" x="-14" color="#3977a1"/><use href="#tree" x="35" color="#238a92"/>
+    <use href="#house" x="55" color="#174877"/><use href="#house" x="102" y="15" color="#3e88b9"/>
+    <use href="#tree" x="163" color="#37a6a4"/><use href="#tree" x="254" color="#20838b"/>
+    <use href="#tree" x="278" y="14" color="#43ada1"/><use href="#house" x="303" color="#266596"/>
+    <use href="#house" x="351" y="21" color="#4282ab"/><use href="#tree" x="405" color="#217e86"/>
+    <use href="#house" x="425" y="-3" color="#195683"/><use href="#house" x="473" y="6" color="#376c9c"/>
+    <use href="#tree" x="535" color="#369d9c"/><use href="#house" x="551" color="#244e76"/>
+  </g>
+  <path d="M0 171h600v75H0z" fill="url(#water)"/>
+  <path d="M0 172h600" stroke="#123b61" stroke-width="7"/>
+  <g stroke="#80c7e9" opacity=".55" stroke-width="2">
+    <path d="M0 185h50m16 0h40m70-4h52m32 5h79m140-4h51m-12 51h38M0 233h60m240-5h71m-37 9h63M120 239h109M508 194h47"/>
+    <path d="M0 211l89-23 90 40 122-30 149 29 120-44 30 4M65 246l24-58m90 40 57 18m65-48 49-24m100 53 32 19"/>
+  </g>
+  <path d="M-5 188h52l56 32h95l59-30h107l73 27h88l81-29M214 174v25l-16 21m103-30 34 23h41l62 33m85-29-43-25h-48m-291 28-46 26" stroke="#85e5ee" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#node" x="47" y="188"/><use href="#node" x="141" y="220"/><use href="#node" x="198" y="220"/>
+  <use href="#node" x="301" y="190"/><use href="#node" x="377" y="214"/><use href="#node" x="437" y="217"/>
+  <use href="#node" x="523" y="217"/><use href="#node" x="431" y="192"/>
+</svg>
