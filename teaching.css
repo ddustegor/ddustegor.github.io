@@ -1,0 +1,331 @@
+/* The main element already supplies 20px of padding. */
+#teaching, #teaching * { box-sizing: border-box; }
+
+#teaching {
+    --blue: #195d88;
+    --line: #cfe2f3;
+    --muted: #465e6c;
+    --tint: #f1f8fb;
+    --ink: #192733;
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 0 50px;
+    color: var(--ink);
+    font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+    font-size: 1.04rem;
+    line-height: 1.46;
+    overflow-wrap: anywhere;
+}
+#teaching :is(h1,h2,h3) {
+    color: #101b22;
+    line-height: 1.22;
+    margin: 0;
+}
+#teaching h1 { font-size: 2rem; }
+#teaching h2 {
+    margin-top: 27px;
+    font-size: 1.5rem;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #acd4e5;
+    scroll-margin-top: 12px;
+}
+#teaching :is(p,ul) {
+    margin: 0;
+    padding: 0;
+}
+#teaching a,
+#teaching button {
+    color: #105f9c;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .14em;
+}
+#teaching a:hover,
+#teaching button:hover {
+    color: #002e57;
+    text-decoration-thickness: 2px;
+}
+#teaching :is(a,button,summary):focus-visible {
+    outline: 2px solid #16577d;
+    outline-offset: 3px;
+}
+#teaching button {
+    font: inherit;
+    line-height: 1.3;
+}
+#teaching button,
+#teaching summary { cursor: pointer; }
+#teaching button {
+    border: none;
+    background: none;
+    text-decoration: underline;
+    padding: 4px 2px;
+}
+#teaching ul { list-style: none; }
+#teaching .dates,
+#teaching .when,
+#teaching .school-details,
+#teaching .tally {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--muted);
+}
+#teaching .meta {
+    display: block;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 2px;
+}
+#teaching .dot {
+    color: #597e92;
+    margin-inline: 3px;
+}
+#teaching .meta em { color: var(--blue); }
+#teaching .dates,
+#teaching .when,
+#teaching .offerings li,
+#teaching .tally {
+    font-variant-numeric: tabular-nums;
+}
+#teaching .dates { text-align: right; }
+#teaching .history > .entry {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(11rem,auto);
+    align-items: baseline;
+    gap: 17px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+}
+#teaching .history .entry > .when,
+#teaching .history .entry > .repeats { text-align: right; }
+#teaching .offerings {
+    font-size: .98rem;
+    color: var(--muted);
+    text-align: left;
+}
+#teaching .offerings li {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 8px;
+}
+#teaching .offerings li + li { margin-top: 5px; }
+#teaching .offerings li span:first-child { font-weight: 600; }
+#teaching .repeats summary {
+    color: #105f9c;
+    font-size: 1rem;
+}
+#teaching .repeats summary:hover {
+    text-decoration: underline;
+    text-underline-offset: .14em;
+}
+#teaching .repeats .offerings {
+    margin-top: 8px;
+    background: var(--tint);
+    padding: 10px 12px;
+}
+
+/* Current courses */
+#teaching .teaching-note {
+    margin: 14px 0 16px;
+    max-width: 80ch;
+    line-height: 1.45;
+    text-wrap: pretty;
+}
+#teaching .ongoing .term-block {
+    display: grid;
+    grid-template-columns: 5.25rem minmax(0,1fr);
+    column-gap: 1.2rem;
+    align-items: baseline;
+}
+#teaching .ongoing .term-block + .term-block { margin-top: 7px; }
+#teaching .ongoing .term-block h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.42;
+    color: #405c6b;
+}
+#teaching .ongoing .entry {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 8.5rem 9rem;
+    gap: 12px;
+    align-items: baseline;
+    font-size: 1.04rem;
+    line-height: 1.46;
+}
+#teaching .ongoing .entry + .entry { margin-top: 7px; }
+#teaching .ongoing a { font-weight: 600; }
+#teaching .ongoing .level,
+#teaching .ongoing .catalogue,
+#teaching .ongoing .since {
+    color: var(--muted);
+    font-size: .97rem;
+    font-variant-numeric: tabular-nums;
+}
+#teaching .ongoing .level {
+    font-style: italic;
+    margin-left: .45rem;
+}
+#teaching .ongoing .since { text-align: right; }
+#teaching .ongoing .catalogue { font-size: .93rem; }
+
+@media (max-width:900px) {
+    #teaching .ongoing .entry {
+        grid-template-columns: minmax(0,1fr) 7.5rem 8.7rem;
+        column-gap: 6px;
+    }
+    #teaching .ongoing .term-block {
+        grid-template-columns: 4.15rem minmax(0,1fr);
+        column-gap: .6rem;
+    }
+}
+
+@media (max-width:750px) {
+    #teaching .ongoing .entry { display: block; }
+    #teaching .ongoing .name { display: block; }
+    #teaching .ongoing .catalogue,
+    #teaching .ongoing .since {
+        font-size: .9rem;
+        display: inline-block;
+    }
+    #teaching .ongoing .since { margin-left: 10px; }
+    #teaching .ongoing .term-block + .term-block,
+    #teaching .ongoing .entry + .entry {
+        margin-top: 11px;
+    }
+}
+
+@media (max-width:430px) {
+    #teaching .ongoing .term-block {
+        grid-template-columns: 3.85rem minmax(0,1fr);
+        column-gap: .4rem;
+    }
+    #teaching .ongoing .term-block h3 { font-size: .94rem; }
+    #teaching .ongoing .entry { line-height: 1.35; }
+    #teaching .ongoing .level {
+        font-size: .9rem;
+        margin-left: .25rem;
+    }
+    #teaching .ongoing .since { margin-left: 6px; }
+}
+#teaching .history > .entry:first-child { padding-top: 0; }
+#teaching .history > .entry:last-child {
+    padding-bottom: 0;
+    border: none;
+}
+
+/* Past teaching */
+#teaching .section-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    border-bottom: 2px solid #acd4e5;
+    margin-top: 32px;
+}
+#teaching .section-title h2 {
+    border: 0;
+    margin: 0;
+}
+#teaching .section-title button { font-size: 1rem; }
+#teaching .institution { border-bottom: 1px solid var(--line); }
+#teaching .institution > summary {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto 1.15rem;
+    gap: 18px;
+    align-items: center;
+    list-style: none;
+    padding: 16px 10px 16px 5px;
+}
+#teaching .institution > summary::-webkit-details-marker { display: none; }
+#teaching .institution > summary:hover,
+#teaching .institution[open] > summary {
+    background: var(--tint);
+}
+#teaching .school-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.32;
+}
+#teaching .short {
+    color: var(--blue);
+    font-size: 1rem;
+    margin-left: 10px;
+}
+#teaching .institution .sign {
+    display: block;
+    width: 17px;
+    height: 17px;
+    position: relative;
+    align-self: center;
+    justify-self: center;
+}
+#teaching .sign::before,
+#teaching .sign::after {
+    content: "";
+    position: absolute;
+    inset: calc(50% - 1px) 2px auto;
+    height: 2px;
+    background: #1a658a;
+}
+#teaching .sign::after { transform: rotate(90deg); }
+#teaching .institution[open] .sign::after { display: none; }
+#teaching .school-details { margin: 14px 0 16px 22px; }
+#teaching .history { margin: 0 40px 20px 22px; }
+
+@media (max-width:790px) {
+    #teaching {
+        margin: 0 -2px;
+        padding: 10px 0 28px;
+    }
+    #teaching h2 {
+        font-size: 1.37rem;
+        margin-top: 24px;
+    }
+    #teaching .institution > summary {
+        gap: 5px 12px;
+        padding: 14px 3px;
+    }
+    #teaching .school-details,
+    #teaching .history { margin-inline: 6px; }
+    #teaching .history > .entry { display: block; }
+    #teaching .history .entry > .when,
+    #teaching .history .entry > .repeats,
+    #teaching .history .dates,
+    #teaching .history .offerings {
+        display: block;
+        text-align: left;
+        margin-top: 4px;
+    }
+}
+
+@media (max-width:625px) {
+    #teaching .institution > summary { grid-template-columns: 1fr 22px; }
+    #teaching .institution .sign {
+        grid-column: 2;
+        grid-row: 1/3;
+    }
+    #teaching .short {
+        display: block;
+        margin: 3px 0 0;
+    }
+}
+
+@media (max-width:500px) {
+    #teaching {
+        margin: 0 -5px;
+        padding: 5px 0 28px;
+    }
+    #teaching h1 { font-size: 1.78rem; }
+    #teaching .meta { font-size: .97rem; }
+    #teaching .dot { margin-inline: 1px; }
+    #teaching .offerings li { grid-template-columns: 5.7rem 1fr; }
+    #teaching .dates { font-size: .96rem; }
+}
+
+@media print {
+    #teaching .open-all { display: none; }
+    #teaching { padding: 0; }
+    #teaching .entry { break-inside: avoid; }
+    #teaching h2,
+    #teaching .institution > summary { break-after: avoid; }
+}
