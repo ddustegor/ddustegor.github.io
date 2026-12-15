@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Düştegör's academic webpage</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css?v=2">
 	<style>
   table {
     border-collapse: collapse;
@@ -70,345 +71,252 @@
         </section>
 
 
-<section id="research" class="tab-content">
-    <h1>Projects</h1>
-
-    <p>
-        My projects connect research in AI and digital twins for critical infrastructures
-        with the education of researchers and engineers who can design, build and deploy
-        reliable systems. They span applied research, doctoral education and professional
-        training, bringing scientific and industrial challenges into computing education.
+<section id="research" class="tab-content" aria-labelledby="projects-heading">
+    <h1 id="projects-heading">Projects</h1>
+    <p class="project-intro">
+        My projects connect research in AI and digital twins for critical infrastructures with the
+        education of researchers and engineers who can design, build and deploy reliable systems.
+        They span applied research, doctoral education and professional training, bringing
+        scientific and industrial challenges into computing education.
     </p>
 
     <h2>Current &amp; Upcoming Projects</h2>
 
-    <ul>
+    <article class="current-project">
+        <div class="project-facts">
+            <h3>DARWIN</h3>
+            <p class="project-type">Research</p>
+            <dl class="project-details">
+                <div>
+                    <dt>Role</dt>
+                    <dd>Co-applicant, WP3 Lead and PhD Supervisor</dd>
+                </div>
+                <div>
+                    <dt>Project duration</dt>
+                    <dd>4.5 years</dd>
+                </div>
+                <div>
+                    <dt>Status</dt>
+                    <dd>Funding awarded</dd>
+                </div>
+            </dl>
+        </div>
+        <div class="project-description">
+            <h4><a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=DARWIN%3A%20twins%20that%20adapt%20to%20change" target="_blank" rel="noopener noreferrer">Drift Adaptation and Resilience in Digital Twins</a></h4>
+            <p>
+                As a town grows and water demand changes, a digital twin of its water network can
+                gradually lose accuracy. DARWIN develops methods to detect this drift and adapt digital
+                twins as the systems they represent change.
+            </p>
+            <p>
+                I lead the work on foundation models for digital twins. Together with Vitens, we will test
+                whether a graph neural network trained to estimate water pressure in one supply area can
+                do the same in another. We will also explore how to adapt the model to estimate flow
+                through pipes.
+            </p>
+            <dl class="project-funding">
+                <div>
+                    <dt>Total project budget</dt>
+                    <dd>Over €2.4 million (NWO KIC Digital Twinning)</dd>
+                </div>
+                <div>
+                    <dt>Funding for the University of Groningen</dt>
+                    <dd>€340,000, including one funded PhD position</dd>
+                </div>
+            </dl>
+        </div>
+    </article>
+
+    <article class="current-project">
+        <div class="project-facts">
+            <h3>m<sup>AI</sup></h3>
+            <p class="project-type">Research · Doctoral Education</p>
+            <dl class="project-details">
+                <div>
+                    <dt>Role</dt>
+                    <dd>Co-Principal Investigator; WP5 Co-Lead; PhD Supervisor; Steering Committee Member</dd>
+                </div>
+                <div>
+                    <dt>Period</dt>
+                    <dd>1 February 2027 – 31 January 2032</dd>
+                </div>
+                <div>
+                    <dt>Status</dt>
+                    <dd>Funding awarded; grant agreement in preparation</dd>
+                </div>
+            </dl>
+        </div>
+        <div class="project-description">
+            <h4>eMpower AI</h4>
+            <p>
+                A Horizon Europe MSCA COFUND doctoral programme developing the next generation of
+                researchers in reliable, scalable and responsible AI. My contribution brings together
+                distributed digital twins for water systems and doctoral education for AI systems at
+                scale.
+            </p>
+            <p>
+                I supervise one PhD project on distributed digital twins for water-system management and
+                co-lead doctoral training activities, including the Career Development Plan process and
+                the new course <em>Methodologies for AI Systems at Scale</em>.
+            </p>
+            <dl class="project-funding">
+                <div>
+                    <dt>Total programme budget</dt>
+                    <dd>€3,460,624</dd>
+                </div>
+                <div>
+                    <dt>EU contribution</dt>
+                    <dd>€1,425,600 (Horizon Europe – MSCA COFUND)</dd>
+                </div>
+                <div>
+                    <dt>Budget for my group</dt>
+                    <dd>Two funded PhD positions, including one under my supervision (€316,800 EU contribution for the two positions, plus institutional and industrial partner co-funding)</dd>
+                </div>
+            </dl>
+        </div>
+    </article>
+
+    <article class="current-project">
+        <div class="project-facts">
+            <h3>DDTClean</h3>
+            <p class="project-type">Research</p>
+            <dl class="project-details">
+                <div>
+                    <dt>Role</dt>
+                    <dd>Principal Investigator; PhD Supervisor</dd>
+                </div>
+                <div>
+                    <dt>Period</dt>
+                    <dd>2024–2028</dd>
+                </div>
+                <div>
+                    <dt>Status</dt>
+                    <dd>Ongoing</dd>
+                </div>
+            </dl>
+        </div>
+        <div class="project-description">
+            <h4><a href="https://doi.org/10.61686/FVTUU99723" target="_blank" rel="noopener noreferrer">Distributed Digital Twin for Clean Water</a></h4>
+            <p>
+                Developing distributed digital twins and AI methods for wastewater monitoring, state
+                estimation and decision support. The project provides the foundation for my current
+                research line on AI-enabled digital twins for water infrastructure.
+            </p>
+            <dl class="project-funding">
+                <div>
+                    <dt>Total project budget</dt>
+                    <dd>€700,000 (NWO Green Water Processes)</dd>
+                </div>
+                <div>
+                    <dt>Budget for my group</dt>
+                    <dd>€350,000, including one funded PhD position</dd>
+                </div>
+            </dl>
+        </div>
+    </article>
+
+    <h2 class="past-title">Past Projects</h2>
+
+    <h3 class="project-group">Recent Projects at the University of Groningen</h3>
+    <ul class="past-projects" role="list">
         <li>
-            <h3>
-                <a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=DARWIN%3A%20twins%20that%20adapt%20to%20change"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    DARWIN – Drift Adaptation and Resilience in Digital Twins
-                </a>
-            </h3>
-
-            <p class="project-labels">
-                <em>Research</em>
-            </p>
-
+            <h4>EIT Digital Master School in Data Science – Senior Teaching Qualification Project</h4>
+            <div class="project-meta"><em>Education &amp; Training</em><span>2024–2025</span></div>
             <p>
-                As a town grows and water demand changes, a digital twin of its water
-                network can gradually lose accuracy. DARWIN develops methods to detect
-                this drift and adapt digital twins as the systems they represent change.
+                Designed RUG's educational and organisational proposal for participation in the EIT
+                Digital Data Science double-degree programme.
             </p>
-
-            <p>
-                I lead the work on foundation models for digital twins. Together with
-                Vitens, we will test whether a graph neural network trained to estimate
-                water pressure in one supply area can do the same in another. We will
-                also explore how to adapt the model to estimate flow through pipes.
-            </p>
-
-            <p>
-                <strong>Role:</strong>
-                Co-applicant, WP3 Lead and PhD Supervisor<br>
-
-                <strong>Project duration:</strong>
-                4.5 years<br>
-
-                <strong>Total project budget:</strong>
-                Over €2.4 million (NWO KIC Digital Twinning)<br>
-
-                <strong>Funding for the University of Groningen:</strong>
-                €340,000, including one funded PhD position<br>
-
-                <strong>Status:</strong>
-                Funding awarded
-            </p>
+            <p class="project-credit">STQ Project Lead; RUG Coordinator</p>
         </li>
-
         <li>
-            <h3>m<sup>AI</sup> – eMpower AI</h3>
-            <p class="project-labels">
-                <em>Research &middot; Doctoral Education</em>
-            </p>
-
+            <h4>LLM for Formative &amp; Summative Assessment</h4>
+            <div class="project-meta"><em>Education &amp; Training</em><span>2024–2025</span></div>
             <p>
-                A Horizon Europe MSCA COFUND doctoral programme developing the next
-                generation of researchers in reliable, scalable and responsible AI.
-                My contribution brings together distributed digital twins for water systems
-                and doctoral education for AI systems at scale.
+                Explored large language models for formative and summative assessment, personalised
+                feedback, reflection and scalable feedback processes.
             </p>
-
-            <p>
-                I supervise one PhD project on distributed digital twins for water-system
-                management and co-lead doctoral training activities, including the Career
-                Development Plan process and the new course
-                <em>Methodologies for AI Systems at Scale</em>.
-            </p>
-
-            <p>
-                <strong>Role:</strong>
-                Co-Principal Investigator; WP5 Co-Lead; PhD Supervisor; Steering Committee Member<br>
-
-                <strong>Period:</strong>
-                1 February 2027 – 31 January 2032<br>
-
-                <strong>Total programme budget:</strong>
-                €3,460,624<br>
-
-                <strong>EU contribution:</strong>
-                €1,425,600 (Horizon Europe – MSCA COFUND)<br>
-
-                <strong>Budget for my group:</strong>
-                Two funded PhD positions, including one under my supervision
-                (€316,800 EU contribution for the two positions, plus institutional
-                and industrial partner co-funding)<br>
-
-                <strong>Status:</strong>
-                Funding awarded; grant agreement in preparation
-            </p>
+            <p class="project-credit">Principal Investigator</p>
         </li>
-
         <li>
-            <h3>
-                <a href="https://doi.org/10.61686/FVTUU99723"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    DDTClean – Distributed Digital Twin for Clean Water
-                </a>
-            </h3>
-
-            <p class="project-labels">
-                <em>Research</em>
-            </p>
-
+            <h4><a href="https://myuniversity.rug.nl/infonet/medewerkers/fse/faculteit/strategie/studentwellbeing/didactional-student-attendance" target="_blank" rel="noopener noreferrer">Student Attendance Inquiry – “To Be or Not to Be… Present in a Lecture”</a></h4>
+            <div class="project-meta"><em>Research · Education &amp; Training</em><span>2025–2026</span></div>
             <p>
-                Developing distributed digital twins and AI methods for wastewater
-                monitoring, state estimation and decision support. The project provides
-                the foundation for my current research line on AI-enabled digital twins
-                for water infrastructure.
+                Department-level inquiry into attendance, engagement, assessment and student
+                participation.
             </p>
-
+            <p class="project-credit">Computing Science Representative</p>
+        </li>
+        <li>
+            <h4><a href="https://vidicourses.lt/" target="_blank" rel="noopener noreferrer">ViDi – Data Science for Manufacturing</a></h4>
+            <div class="project-meta"><em>Education &amp; Training</em><span>2024–2025</span></div>
             <p>
-                <strong>Role:</strong>
-                Principal Investigator; PhD Supervisor<br>
-
-                <strong>Period:</strong>
-                2024–2028<br>
-
-                <strong>Total project budget:</strong>
-                €700,000 (NWO Green Water Processes)<br>
-
-                <strong>Budget for my group:</strong>
-                €350,000, including one funded PhD position<br>
-
-                <strong>Status:</strong>
-                Ongoing
+                Professional data-science training for manufacturing professionals.
             </p>
+            <p class="project-credit">Lead Instructional Designer for three courses · €388,516 (EIT Manufacturing)</p>
+        </li>
+        <li>
+            <h4><a href="https://web.gi.grenoble-inp.fr/aisme/learningpaths" target="_blank" rel="noopener noreferrer">AISME – AI Solutions in SMEs</a></h4>
+            <div class="project-meta"><em>Education &amp; Training</em><span>2023–2024</span></div>
+            <p>
+                Workplace-integrated AI training for SME managers and engineers.
+            </p>
+            <p class="project-credit">Lead Solution Developer · €311,066 (EIT Manufacturing)</p>
         </li>
     </ul>
 
-    <h2>Past Projects</h2>
-
-    <h3>Recent Projects at the University of Groningen</h3>
-
-    <ul>
+    <h3 class="project-group">Selected Earlier Research Projects</h3>
+    <ul class="past-projects" role="list">
         <li>
-            <strong>
-                EIT Digital Master School in Data Science –
-                Senior Teaching Qualification Project
-            </strong>
-            <span class="project-labels">
-                &middot; <em>Education &amp; Training</em>
-            </span><br>
-
-            Designed RUG's educational and organisational proposal for participation
-            in the EIT Digital Data Science double-degree programme.
-            <strong>Role:</strong> STQ Project Lead; RUG Coordinator.
-            <strong>Period:</strong> 2024–2025.
+            <h4>Machine Learning Based Networked Control System for Energy, Power and Load Management (ML-NCSys)</h4>
+            <p class="project-credit">Principal Investigator · RDO RDICC · SAR 1,581,000</p>
         </li>
-
         <li>
-            <strong>LLM for Formative &amp; Summative Assessment</strong>
-            <span class="project-labels">
-                &middot; <em>Education &amp; Training</em>
-            </span><br>
-
-            Explored large language models for formative and summative assessment,
-            personalised feedback, reflection and scalable feedback processes.
-            <strong>Role:</strong> Principal Investigator.
-            <strong>Period:</strong> 2024–2025.
+            <h4>Smart Campus Energy Management System</h4>
+            <p class="project-credit">Principal Investigator · DSR-IAU · SAR 190,000</p>
         </li>
-
         <li>
-            <strong>
-                <a href="https://myuniversity.rug.nl/infonet/medewerkers/fse/faculteit/strategie/studentwellbeing/didactional-student-attendance"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Student Attendance Inquiry –
-                    “To Be or Not to Be… Present in a Lecture”
-                </a>
-            </strong>
-            <span class="project-labels">
-                &middot; <em>Research &middot; Education &amp; Training</em>
-            </span><br>
-
-            Department-level inquiry into attendance, engagement, assessment
-            and student participation.
-            <strong>Role:</strong> Computing Science Representative.
-            <strong>Period:</strong> 2025–2026.
+            <h4>IoT Based Smart Water Tanks</h4>
+            <p class="project-credit">Co-Principal Investigator · DSR-IAU · SAR 149,400</p>
         </li>
-
         <li>
-            <strong>
-                <a href="https://vidicourses.lt/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    ViDi – Data Science for Manufacturing
-                </a>
-            </strong>
-            <span class="project-labels">
-                &middot; <em>Education &amp; Training</em>
-            </span><br>
-
-            Professional data-science training for manufacturing professionals.
-            <strong>Role:</strong> Lead Instructional Designer for three courses.
-            <strong>Period:</strong> 2024–2025.
-            <strong>Funding:</strong> €388,516 (EIT Manufacturing).
+            <h4>Towards Increased Integration of Renewable Energy: How Ready is Society for the Transition in Saudi Arabia?</h4>
+            <p class="project-credit">Principal Investigator · DSR, University of Dammam · SAR 92,800</p>
         </li>
-
         <li>
-            <strong>
-                <a href="https://web.gi.grenoble-inp.fr/aisme/learningpaths"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    AISME – AI Solutions in SMEs
-                </a>
-            </strong>
-            <span class="project-labels">
-                &middot; <em>Education &amp; Training</em>
-            </span><br>
-
-            Workplace-integrated AI training for SME managers and engineers.
-            <strong>Role:</strong> Lead Solution Developer.
-            <strong>Period:</strong> 2023–2024.
-            <strong>Funding:</strong> €311,066 (EIT Manufacturing).
+            <h4>Improving Readiness of Youth to Enter the Labor Market (Education for Employment)</h4>
+            <p class="project-credit">Co-Principal Investigator · DSR-IAU · SAR 52,800</p>
+        </li>
+        <li>
+            <h4>Distributed Intelligence for a Self-Healing Wide-Area Microgrid Protection Scheme</h4>
+            <p class="project-credit">Principal Investigator · DSR, University of Dammam · SAR 29,400</p>
+        </li>
+        <li>
+            <h4>Sa'ed Robot – Aramco's Data Center</h4>
+            <p class="project-credit">Student Supervisor · DSR, University of Dammam · SAR 6,835</p>
         </li>
     </ul>
 
-    <h3>Selected Earlier Research Projects</h3>
-
-    <ul>
+    <h3 class="project-group">Earlier International Research</h3>
+    <ul class="past-projects" role="list">
         <li>
-            <strong>
-                Machine Learning Based Networked Control System for Energy,
-                Power and Load Management (ML-NCSys)
-            </strong>
-            &middot; Principal Investigator
-            &middot; RDO RDICC
-            &middot; SAR 1,581,000
+            <h4>Electric Ship Research and Development Consortium: Modeling &amp; Simulation</h4>
+            <p class="project-credit">Florida State University · Postdoctoral Researcher · Office of Naval Research</p>
         </li>
-
         <li>
-            <strong>Smart Campus Energy Management System</strong>
-            &middot; Principal Investigator
-            &middot; DSR-IAU
-            &middot; SAR 190,000
+            <h4>Attainability of Power Distribution System Reliability</h4>
+            <p class="project-credit">Florida State University · Postdoctoral Researcher · NSF FREEDM Systems ERC</p>
         </li>
-
         <li>
-            <strong>IoT Based Smart Water Tanks</strong>
-            &middot; Co-Principal Investigator
-            &middot; DSR-IAU
-            &middot; SAR 149,400
+            <h4>An Agent-Based Solution to Complexity in the All-Electric Ship</h4>
+            <p class="project-credit">Florida State University · Postdoctoral Researcher · Office of Naval Research</p>
         </li>
-
         <li>
-            <strong>
-                Towards Increased Integration of Renewable Energy:
-                How Ready is Society for the Transition in Saudi Arabia?
-            </strong>
-            &middot; Principal Investigator
-            &middot; DSR, University of Dammam
-            &middot; SAR 92,800
+            <h4>FAMLEARNS – Multimedia Learning Resource Management System for STEM Instructional Enhancement</h4>
+            <p class="project-credit">Florida A&amp;M University · Proposal Contributor · U.S. Department of Education</p>
         </li>
-
         <li>
-            <strong>
-                Improving Readiness of Youth to Enter the Labor Market
-                (Education for Employment)
-            </strong>
-            &middot; Co-Principal Investigator
-            &middot; DSR-IAU
-            &middot; SAR 52,800
-        </li>
-
-        <li>
-            <strong>
-                Distributed Intelligence for a Self-Healing Wide-Area
-                Microgrid Protection Scheme
-            </strong>
-            &middot; Principal Investigator
-            &middot; DSR, University of Dammam
-            &middot; SAR 29,400
-        </li>
-
-        <li>
-            <strong>Sa'ed Robot – Aramco's Data Center</strong>
-            &middot; Student Supervisor
-            &middot; DSR, University of Dammam
-            &middot; SAR 6,835
-        </li>
-    </ul>
-
-    <h3>Earlier International Research</h3>
-
-    <ul>
-        <li>
-            <strong>
-                Electric Ship Research and Development Consortium:
-                Modeling &amp; Simulation
-            </strong>
-            &middot; Florida State University
-            &middot; Postdoctoral Researcher
-            &middot; Office of Naval Research
-        </li>
-
-        <li>
-            <strong>Attainability of Power Distribution System Reliability</strong>
-            &middot; Florida State University
-            &middot; Postdoctoral Researcher
-            &middot; NSF FREEDM Systems ERC
-        </li>
-
-        <li>
-            <strong>
-                An Agent-Based Solution to Complexity in the All-Electric Ship
-            </strong>
-            &middot; Florida State University
-            &middot; Postdoctoral Researcher
-            &middot; Office of Naval Research
-        </li>
-
-        <li>
-            <strong>
-                FAMLEARNS – Multimedia Learning Resource Management System
-                for STEM Instructional Enhancement
-            </strong>
-            &middot; Florida A&amp;M University
-            &middot; Proposal Contributor
-            &middot; U.S. Department of Education
-        </li>
-
-        <li>
-            <strong>
-                DAMADICS – Development and Application of Methods for
-                Actuator Diagnosis in Industrial Control Systems
-            </strong>
-            &middot; Université des Sciences et Technologies de Lille
-            &middot; PhD Researcher
-            &middot; European Community FP5 Research Training Network
+            <h4>DAMADICS – Development and Application of Methods for Actuator Diagnosis in Industrial Control Systems</h4>
+            <p class="project-credit">Université des Sciences et Technologies de Lille · PhD Researcher · European Community FP5 Research Training Network</p>
         </li>
     </ul>
 </section>

@@ -1,0 +1,232 @@
+/* Keep these rules local to the Projects tab. The site's main element adds 20px on each side. */
+#research {
+    --project-line: #cfe2f3;
+    --project-muted: #465e6c;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 20px 0 40px;
+    color: #192733;
+    font: 1.04rem/1.46 Calibri, Carlito, "Segoe UI", sans-serif;
+    overflow-wrap: anywhere;
+}
+
+#research :is(h1, h2, h3, h4) {
+    color: #101b22;
+    line-height: 1.22;
+    margin: 0;
+}
+
+#research h1 {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+#research h2 {
+    font-size: 1.5rem;
+    margin-top: 28px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #acd4e5;
+}
+
+#research p {
+    margin: 0;
+    text-wrap: pretty;
+}
+
+#research .project-intro {
+    max-width: 107ch;
+}
+
+#research a {
+    color: #105f9c;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.14em;
+}
+
+#research a:hover {
+    color: #002e57;
+    text-decoration-thickness: 2px;
+}
+
+#research a:focus-visible {
+    outline: 2px solid #16577d;
+    outline-offset: 3px;
+}
+
+/* Current projects */
+#research .current-project {
+    display: grid;
+    grid-template-columns: minmax(210px, 25%) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 42px);
+    padding: 24px 0 25px;
+    border-bottom: 1px solid var(--project-line);
+}
+
+#research .project-facts {
+    padding-right: 24px;
+    border-right: 1px solid #bfdce9;
+}
+
+#research .project-facts h3 {
+    font-size: 1.68rem;
+    color: #195d88;
+}
+
+#research sup {
+    line-height: 0;
+    font-size: 0.62em;
+}
+
+#research .project-type {
+    color: var(--project-muted);
+    font-style: italic;
+    line-height: 1.25;
+    margin: 0.2rem 0 1.15rem;
+}
+
+#research .project-details {
+    font-size: 1rem;
+    line-height: 1.32;
+    margin: 0;
+}
+
+#research .project-details div + div {
+    margin-top: 10px;
+}
+
+#research dt {
+    font-weight: bold;
+    color: #214f6c;
+}
+
+#research dd {
+    margin: 0;
+}
+
+#research .project-description h4 {
+    font-size: 1.36rem;
+    margin: 3px 0 12px;
+}
+
+#research .project-description p {
+    margin: 10px 0;
+}
+
+#research .project-funding {
+    background: #f1f8fb;
+    margin: 18px 0 0;
+    padding: 13px 17px;
+    font-size: 1rem;
+    line-height: 1.37;
+}
+
+#research .project-funding dt {
+    color: #23465b;
+}
+
+#research .project-funding > div {
+    display: grid;
+    grid-template-columns: 31% 1fr;
+    gap: 16px;
+}
+
+#research .project-funding div + div {
+    margin-top: 9px;
+}
+
+/* Past projects */
+#research .past-title {
+    margin-top: 37px;
+}
+
+#research .project-group {
+    font-size: 1.24rem;
+    margin: 23px 0 6px;
+}
+
+#research .past-projects {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#research .past-projects li {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--project-line);
+}
+
+#research .past-projects li > * {
+    max-width: 1020px;
+}
+
+#research .past-projects h4 {
+    font-size: 1.1rem;
+}
+
+#research .past-projects p {
+    margin-top: 0.25rem;
+}
+
+#research .project-credit,
+#research .project-meta {
+    color: var(--project-muted);
+}
+
+#research .project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 13px;
+    font-size: 1rem;
+    margin-top: 6px;
+}
+
+#research .project-meta span {
+    border-left: 1px solid #b1cdda;
+    padding-left: 13px;
+}
+
+@media (max-width: 790px) {
+    #research {
+        margin: 0 -2px;
+        padding: 14px 0 20px;
+    }
+
+    #research h2 {
+        font-size: 1.37rem;
+        margin-top: 24px;
+    }
+
+    #research .current-project {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    #research .project-facts {
+        border: 0;
+        padding: 0;
+    }
+
+    #research .project-type { margin-bottom: 12px; }
+    #research .project-details div + div { margin-top: 5px; }
+    #research .project-details :is(dt, dd) { display: inline; }
+    #research .project-details dt { margin-right: 0.25em; }
+
+    #research .project-description h4 {
+        font-size: 1.15rem;
+        margin: 2px 0 8px;
+    }
+}
+
+@media (max-width: 570px) {
+    #research .project-funding > div { display: block; }
+    #research .project-funding div + div { margin-top: 10px; }
+    #research .project-meta { gap: 3px 9px; }
+    #research .project-meta span { padding-left: 0; border: 0; }
+    #research .project-meta span::before { content: "·"; padding-right: 9px; }
+}
+
+@media print {
+    #research .current-project,
+    #research .past-projects li { break-inside: avoid; }
+    #research :is(h2, h3) { break-after: avoid; }
+}
