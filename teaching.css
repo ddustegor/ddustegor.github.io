@@ -61,68 +61,14 @@
     padding: 4px 2px;
 }
 #teaching ul { list-style: none; }
-#teaching .dates,
-#teaching .when,
-#teaching .school-details,
 #teaching .tally {
     font-size: 1rem;
     font-weight: 400;
     color: var(--muted);
 }
-#teaching .meta {
-    display: block;
-    font-size: 1rem;
-    font-weight: 400;
-    color: var(--muted);
-    margin-top: 2px;
-}
-#teaching .dot {
-    color: #597e92;
-    margin-inline: 3px;
-}
-#teaching .meta em { color: var(--blue); }
-#teaching .dates,
-#teaching .when,
-#teaching .offerings li,
-#teaching .tally {
-    font-variant-numeric: tabular-nums;
-}
-#teaching .dates { text-align: right; }
-#teaching .history > .entry {
-    display: grid;
-    grid-template-columns: minmax(0,1fr) minmax(11rem,auto);
-    align-items: baseline;
-    gap: 17px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--line);
-}
-#teaching .history .entry > .when,
-#teaching .history .entry > .repeats { text-align: right; }
-#teaching .offerings {
-    font-size: .98rem;
-    color: var(--muted);
-    text-align: left;
-}
-#teaching .offerings li {
-    display: grid;
-    grid-template-columns: 7rem 1fr;
-    gap: 8px;
-}
-#teaching .offerings li + li { margin-top: 5px; }
+#teaching .tally,
+#teaching .offerings li { font-variant-numeric: tabular-nums; }
 #teaching .offerings li span:first-child { font-weight: 600; }
-#teaching .repeats summary {
-    color: #105f9c;
-    font-size: 1rem;
-}
-#teaching .repeats summary:hover {
-    text-decoration: underline;
-    text-underline-offset: .14em;
-}
-#teaching .repeats .offerings {
-    margin-top: 8px;
-    background: var(--tint);
-    padding: 10px 12px;
-}
 
 /* Current courses */
 #teaching .teaching-note {
@@ -207,11 +153,6 @@
     }
     #teaching .ongoing .since { margin-left: 6px; }
 }
-#teaching .history > .entry:first-child { padding-top: 0; }
-#teaching .history > .entry:last-child {
-    padding-bottom: 0;
-    border: none;
-}
 
 /* Past teaching */
 #teaching .section-title {
@@ -269,8 +210,6 @@
 }
 #teaching .sign::after { transform: rotate(90deg); }
 #teaching .institution[open] .sign::after { display: none; }
-#teaching .school-details { margin: 14px 0 16px 22px; }
-#teaching .history { margin: 0 40px 20px 22px; }
 
 @media (max-width:790px) {
     #teaching {
@@ -284,17 +223,6 @@
     #teaching .institution > summary {
         gap: 5px 12px;
         padding: 14px 3px;
-    }
-    #teaching .school-details,
-    #teaching .history { margin-inline: 6px; }
-    #teaching .history > .entry { display: block; }
-    #teaching .history .entry > .when,
-    #teaching .history .entry > .repeats,
-    #teaching .history .dates,
-    #teaching .history .offerings {
-        display: block;
-        text-align: left;
-        margin-top: 4px;
     }
 }
 
@@ -316,16 +244,128 @@
         padding: 5px 0 28px;
     }
     #teaching h1 { font-size: 1.78rem; }
-    #teaching .meta { font-size: .97rem; }
-    #teaching .dot { margin-inline: 1px; }
-    #teaching .offerings li { grid-template-columns: 5.7rem 1fr; }
-    #teaching .dates { font-size: .96rem; }
+}
+
+/* Inside the university sections */
+#teaching .recollection { margin: 13px 10px 21px 22px; }
+#teaching .recollection p {
+    max-width: 94ch;
+    line-height: 1.46;
+    text-wrap: pretty;
+}
+#teaching .recollection p + p { margin-top: 7px; }
+#teaching .recollection em { color: inherit; }
+#teaching .recollection ul { margin-top: 12px; }
+#teaching .recollection li {
+    line-height: 1.4;
+    font-size: 1.02rem;
+}
+#teaching .recollection li + li { margin-top: 5px; }
+#teaching .recollection .course {
+    display: grid;
+    grid-template-columns: 9.55rem minmax(0,1fr);
+    gap: 10px;
+    align-items: baseline;
+}
+#teaching .recollection .period,
+#teaching .recollection .note,
+#teaching .recollection .course-ref {
+    font-size: .955rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+#teaching .recollection .note {
+    margin-left: .5rem;
+    font-style: italic;
+}
+#teaching .recollection .rug .course { grid-template-columns: 9.55rem minmax(0,1fr) 8.5rem 5.2rem; }
+#teaching .recollection .rug .course-ref:last-child {
+    text-align: right;
+    padding-right: 2px;
+}
+#teaching .recollection .course a { font-weight: 500; }
+#teaching .recollection .load {
+    display: inline-block;
+    vertical-align: baseline;
+    margin-left: 10px;
+    max-width: 100%;
+}
+#teaching .recollection .load[open] {
+    display: block;
+    margin: 4px 0 8px;
+}
+#teaching .recollection .load summary {
+    width: fit-content;
+    color: #105f9c;
+    font-size: .94rem;
+    line-height: 1.45;
+}
+#teaching .recollection .load summary:hover {
+    text-decoration: underline;
+    text-underline-offset: .14em;
+}
+#teaching .recollection .load ul {
+    margin: 5px 0 6px 5px;
+    padding: 1px 0 1px 12px;
+    border-left: 2px solid #cfe2f3;
+}
+#teaching .recollection .load li {
+    display: grid;
+    grid-template-columns: 6.25rem 1fr;
+    gap: 6px;
+    color: var(--muted);
+    font-size: .935rem;
+}
+#teaching .recollection .load li + li { margin-top: 3px; }
+#teaching .recollection .title { min-width: 0; }
+#teaching .recollection .course .title em { font-style: normal; }
+
+@media (max-width:875px) {
+    #teaching .recollection .rug .course {
+        grid-template-columns: 6.5rem 1fr;
+        gap: 1px 10px;
+    }
+    #teaching .recollection .rug .codes {
+        grid-column: 2;
+        display: flex;
+        gap: 13px;
+    }
+    #teaching .recollection .rug .course-ref:last-child { text-align: left; }
+    #teaching .recollection .rug .course + .course { margin-top: 9px; }
+}
+
+@media (min-width:876px) {
+    #teaching .recollection .rug .codes { display: contents; }
+}
+
+@media (max-width:750px) {
+    #teaching .recollection { margin: 10px 4px 18px; }
+    #teaching .recollection .course { grid-template-columns: 7.5rem 1fr; }
+    #teaching .recollection .load {
+        display: block;
+        margin: 2px 0 4px;
+    }
+    #teaching .recollection .note { margin-left: .3rem; }
+    #teaching .recollection .course + .course { margin-top: 8px; }
+}
+
+@media (max-width:540px) {
+    #teaching .recollection .course,
+    #teaching .recollection .rug .course { display: block; }
+    #teaching .recollection .period {
+        display: block;
+        font-size: .91rem;
+    }
+    #teaching .recollection .course-ref { font-size: .9rem; }
+    #teaching .recollection .note { font-size: .93rem; }
+    #teaching .recollection .load li { grid-template-columns: 5.5rem 1fr; }
 }
 
 @media print {
     #teaching .open-all { display: none; }
     #teaching { padding: 0; }
-    #teaching .entry { break-inside: avoid; }
+    #teaching .entry,
+    #teaching .course { break-inside: avoid; }
     #teaching h2,
     #teaching .institution > summary { break-after: avoid; }
 }
