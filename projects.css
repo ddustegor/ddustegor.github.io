@@ -380,7 +380,7 @@
 }
 #research .earlier-projects li {
     padding: .46rem 0 .46rem .15rem;
-    border-bottom: 1px solid #e0ecf3;
+    border-bottom: 0;
 }
 #research .earlier-projects li::marker { color: #236994; }
 #research .earlier-projects h4,
