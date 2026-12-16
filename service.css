@@ -1,0 +1,146 @@
+/* The site's main element provides the outer 20px of padding. */
+#service, #service * { box-sizing: border-box; }
+#service {
+    --ink: #192733;
+    --muted: #465e6c;
+    --blue: #195d88;
+    --link: #105f9c;
+    --rule: #acd4e5;
+    --line: #cfe2f3;
+    --pale: #f1f8fb;
+    --font: Calibri, Carlito, "Segoe UI", sans-serif;
+    font: 1.04rem/1.46 var(--font);
+    color: var(--ink);
+    max-width: 1150px;
+    margin: auto;
+    padding: 11px 0 30px;
+    overflow-wrap: anywhere;
+    scroll-margin-top: 8rem;
+}
+#service :is(h1,h2,h3,p,ul) { margin: 0; padding: 0; }
+#service :is(h1,h2,h3) { line-height: 1.23; color: #101b22; }
+#service h1 { font-size: 2rem; }
+#service h2 { font-size: 1.5rem; scroll-margin-top: 20px; }
+#service h3 { font-size: 1.16rem; color: var(--blue); }
+#service ul { list-style: none; }
+#service p, #service .wording { text-wrap: pretty; }
+#service a {
+    color: var(--link);
+    text-underline-offset: .14em;
+    text-decoration-thickness: 1px;
+}
+#service a:hover { color: #002e57; text-decoration-thickness: 2px; }
+#service :is(a,summary):focus-visible { outline: 2px solid #16577d; outline-offset: 3px; }
+#service .title, #service .jump {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px 19px;
+}
+#service .line { margin-top: 27px; padding-bottom: 8px; border-bottom: 2px solid var(--rule); }
+#service .jump, #service .back { font-size: 1rem; }
+#service .back { display: inline-block; margin-top: 22px; }
+#service .when, #service .profile span, #service .note, #service small, #service .glossary {
+    color: var(--muted);
+    font-size: 1rem;
+    font-weight: 400;
+}
+#service .when, #service .profile span { font-variant-numeric: tabular-nums; }
+#service .dot { color: #648092; padding: 0 2px; }
+#service .note { display: block; font-style: italic; line-height: 1.4; margin-top: 1px; }
+
+/* Align dates and category names with the short introductory profiles. */
+#service .profile, #service .talks > li, #service .band {
+    display: grid;
+    grid-template-columns: 211px minmax(0,1fr);
+    align-items: baseline;
+    column-gap: 46px;
+}
+#service .profile { column-gap: 22px; padding: 16px 0; }
+#service .profile + .profile, #service .band + .band { border-top: 1px solid var(--line); }
+#service .profile:last-of-type { padding-bottom: 3px; }
+#service .profile span { display: block; margin-top: 3px; }
+#service .profile p { border-left: 2px solid var(--line); padding-left: 22px; max-width: 90ch; }
+
+#service .talks > li { padding: 13px 0; line-height: 1.36; }
+#service .talks > li + li { border-top: 1px solid #e1edf4; }
+#service .talks strong { font-size: 1.12rem; font-weight: 600; line-height: 1.32; }
+#service .talks p { font-size: 1rem; color: var(--muted); margin-top: 2px; line-height: 1.37; }
+#service .talks .when { color: #3f5f70; }
+#service .earlier { border-block: 1px solid var(--line); }
+#service summary {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    list-style: none;
+    cursor: pointer;
+    padding: 11px 9px 11px 0;
+    color: var(--blue);
+    font-size: 1.075rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+#service summary::-webkit-details-marker { display: none; }
+#service summary::after { content: "+"; font: 1.28rem/1 var(--font); align-self: center; }
+#service details[open] > summary::after { content: "−"; }
+#service summary:hover { background: var(--pale); }
+#service summary span { flex: 1; }
+#service summary small { white-space: nowrap; text-align: right; font-size: .96rem; }
+#service details[open] > summary {
+    border-bottom: 1px solid var(--line);
+    background: var(--pale);
+    padding-left: 11px;
+}
+
+#service .band { padding: 14px 0; }
+#service .band h3 { font-size: 1.075rem; line-height: 1.35; color: #254f67; }
+#service .rows > li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 9px 24px;
+    line-height: 1.36;
+}
+#service .rows > li + li { margin-top: 8px; }
+#service .rows .when { text-align: right; flex-shrink: 0; max-width: 15rem; text-wrap: pretty; }
+#service .journals { columns: 2; column-gap: 2.6rem; line-height: 1.36; }
+#service .journals li { break-inside: avoid; padding-bottom: 7px; }
+#service .glossary { margin-top: 31px; padding-top: 14px; border-top: 1px solid var(--line); }
+#service .glossary h3 { font-size: 1.025rem; color: var(--muted); margin-bottom: 6px; }
+#service .glossary ul { display: flex; flex-wrap: wrap; gap: 3px 20px; line-height: 1.45; }
+#service .glossary li { font-size: .965rem; }
+#service .glossary b { font-weight: 600; padding-right: 2px; }
+
+@media (max-width: 939px) {
+    #service .band, #service .profile, #service .talks > li { grid-template-columns: 165px minmax(0,1fr); gap: 14px; }
+    #service .rows > li { gap: 7px 13px; }
+    #service .rows > li + li { margin-top: 10px; }
+    #service .rows .when { max-width: 10rem; }
+    #service .journals { columns: 1; }
+}
+@media (max-width: 700px) {
+    #service { margin-inline: -2px; padding: 4px 0 22px; }
+    #service h1 { font-size: 1.83rem; }
+    #service h2 { font-size: 1.35rem; }
+    #service .line { margin-top: 22px; }
+    #service .jump { justify-content: flex-start; gap: 3px 15px; font-size: .985rem; }
+    #service .band, #service .profile, #service .talks > li { display: block; }
+    #service .profile, #service .band { padding: 13px 0; }
+    #service .band h3 { margin-bottom: 8px; }
+    #service .profile p { border: 0; padding: 0; margin-top: 6px; }
+    #service .profile span { margin-top: 2px; }
+    #service .rows > li { flex-direction: column; align-items: flex-start; gap: 2px; }
+    #service .rows > li + li { margin-top: 13px; }
+    #service .rows .when { max-width: 100%; text-align: left; font-size: .95rem; }
+    #service .talks .when { display: block; margin-bottom: 3px; font-size: .94rem; }
+    #service .talks strong { font-size: 1.08rem; }
+    #service summary { gap: 9px; padding-block: 12px; padding-right: 2px; }
+    #service .glossary ul { display: grid; gap: 5px; }
+}
+@media print {
+    #service .jump, #service .back { display: none; }
+    #service { padding: 0; }
+    #service .band > h3, #service .line { break-after: avoid; }
+    #service li, #service .profile { break-inside: avoid; }
+}
