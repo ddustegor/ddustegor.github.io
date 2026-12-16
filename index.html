@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Düştegör's academic webpage</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="projects.css?v=3">
+    <link rel="stylesheet" href="projects.css?v=4">
+    <script defer src="projects.js?v=1"></script>
     <link rel="stylesheet" href="publications.css?v=2">
     <script defer src="publications.js?v=2"></script>
     <link rel="stylesheet" href="teaching.css?v=2">
@@ -106,18 +107,29 @@
             </dl>
         </div>
         <div class="project-description">
-            <h4><a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=DARWIN%3A%20twins%20that%20adapt%20to%20change" target="_blank" rel="noopener noreferrer">Drift Adaptation and Resilience in Digital Twins</a></h4>
-            <p>
-                As a town grows and water demand changes, a digital twin of its water network can
-                gradually lose accuracy. DARWIN develops methods to detect this drift and adapt digital
-                twins as the systems they represent change.
-            </p>
-            <p>
-                I lead the work on foundation models for digital twins. Together with Vitens, we will test
-                whether a graph neural network trained to estimate water pressure in one supply area can
-                do the same in another. We will also explore how to adapt the model to estimate flow
-                through pipes.
-            </p>
+            <div class="project-body darwin">
+                <div class="project-copy">
+                    <h4><a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=DARWIN%3A%20twins%20that%20adapt%20to%20change" target="_blank" rel="noopener noreferrer">Drift Adaptation and Resilience in Digital Twins</a></h4>
+                    <p>
+                        As a town grows and water demand changes, a digital twin of its water network can
+                        gradually lose accuracy. DARWIN develops methods to detect this drift and adapt digital
+                        twins as the systems they represent change.
+                    </p>
+                    <p>
+                        I lead the work on foundation models for digital twins. Together with Vitens, we will test
+                        whether a graph neural network trained to estimate water pressure in one supply area can
+                        do the same in another. We will also explore how to adapt the model to estimate flow
+                        through pipes.
+                    </p>
+                </div>
+                <figure class="project-figure">
+                    <button class="open-figure" type="button" title="Enlarge DARWIN illustration" aria-label="Enlarge DARWIN illustration" aria-haspopup="dialog">
+                        <img width="2030" height="1496" src="images/darwin.webp" alt="A forest, its digital twin and the people who use it.">
+                    </button>
+                    <figcaption><span class="credit"><a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=Geerten%20Hengeveld%20(CC%20BY)" target="_blank" rel="noopener noreferrer">Geerten Hengeveld</a> · <a href="https://creativecommons.org/cc-licenses/#:~:text=This%20license%20enables%20reusers%20to%20distribute" target="_blank" rel="noopener noreferrer">CC BY</a></span></figcaption>
+                    <template>DARWIN cover illustration by Geerten Hengeveld · <a href="https://creativecommons.org/cc-licenses/#:~:text=This%20license%20enables%20reusers%20to%20distribute" target="_blank" rel="noopener noreferrer">CC BY</a> · <a href="https://www.rug.nl/fse/news/awards-and-grants/kic-call-digital-twinning?lang=en#:~:text=Geerten%20Hengeveld%20(CC%20BY)" target="_blank" rel="noopener noreferrer">University of Groningen</a> · <a href="https://www.rug.nl/fse/news/awards-and-grants/darwin-cover-illustration.png" target="_blank" rel="noopener noreferrer">Original illustration</a>. The background view fades the image at its left edge.</template>
+                </figure>
+            </div>
             <dl class="project-funding">
                 <div>
                     <dt>Total project budget</dt>
@@ -151,18 +163,29 @@
             </dl>
         </div>
         <div class="project-description">
-            <h4>eMpower AI</h4>
-            <p>
-                A Horizon Europe MSCA COFUND doctoral programme developing the next generation of
-                researchers in reliable, scalable and responsible AI. My contribution brings together
-                distributed digital twins for water systems and doctoral education for AI systems at
-                scale.
-            </p>
-            <p>
-                I supervise one PhD project on distributed digital twins for water-system management and
-                co-lead doctoral training activities, including the Career Development Plan process and
-                the new course <em>Methodologies for AI Systems at Scale</em>.
-            </p>
+            <div class="project-body empower-ai">
+                <div class="project-copy">
+                    <h4>eMpower AI</h4>
+                    <p>
+                        A Horizon Europe MSCA COFUND doctoral programme developing the next generation of
+                        researchers in reliable, scalable and responsible AI. My contribution brings together
+                        distributed digital twins for water systems and doctoral education for AI systems at
+                        scale.
+                    </p>
+                    <p>
+                        I supervise one PhD project on distributed digital twins for water-system management and
+                        co-lead doctoral training activities, including the Career Development Plan process and
+                        the new course <em>Methodologies for AI Systems at Scale</em>.
+                    </p>
+                </div>
+                <figure class="project-figure">
+                    <button class="open-figure" type="button" title="Enlarge eMpower AI diagram" aria-label="Enlarge eMpower AI diagram" aria-haspopup="dialog">
+                        <img width="1152" height="540" src="images/empower-ai.webp" alt="eMpower AI brings software research and doctoral training together to take AI systems from prototype to production.">
+                    </button>
+                    <figcaption><span class="credit">Commissioned for eMpower AI</span></figcaption>
+                    <template>Diagram commissioned for <a href="https://www.rug.nl/fse/news/awards-and-grants/empower-ai?lang=en" target="_blank" rel="noopener noreferrer">eMpower AI</a>.</template>
+                </figure>
+            </div>
             <dl class="project-funding">
                 <div>
                     <dt>Total programme budget</dt>
@@ -200,12 +223,23 @@
             </dl>
         </div>
         <div class="project-description">
-            <h4><a href="https://doi.org/10.61686/FVTUU99723" target="_blank" rel="noopener noreferrer">Distributed Digital Twin for Clean Water</a></h4>
-            <p>
-                Developing distributed digital twins and AI methods for wastewater monitoring, state
-                estimation and decision support. The project provides the foundation for my current
-                research line on AI-enabled digital twins for water infrastructure.
-            </p>
+            <div class="project-body ddtclean">
+                <div class="project-copy">
+                    <h4><a href="https://doi.org/10.61686/FVTUU99723" target="_blank" rel="noopener noreferrer">Distributed Digital Twin for Clean Water</a></h4>
+                    <p>
+                        Developing distributed digital twins and AI methods for wastewater monitoring, state
+                        estimation and decision support. The project provides the foundation for my current
+                        research line on AI-enabled digital twins for water infrastructure.
+                    </p>
+                </div>
+                <figure class="project-figure">
+                    <button class="open-figure" type="button" title="Enlarge DDTClean diagram" aria-label="Enlarge DDTClean diagram" aria-haspopup="dialog">
+                        <img width="1024" height="517" src="images/ddtclean.webp" alt="Sewage, rainwater and groundwater flow to a treatment plant. Sensors feed a set of connected digital twins for collection, treatment and discharge.">
+                    </button>
+                    <figcaption><span class="credit">Diagram by Dilek Düştegör</span></figcaption>
+                    <template>Diagram by Dilek Düştegör · <a href="https://www.rug.nl/fse/news/rug-en-chinese-verbeteren-afvalwaterbeheer?lang=en#:~:text=Schematic%20system%20overview%20for%20use%20case" target="_blank" rel="noopener noreferrer">University of Groningen announcement</a></template>
+                </figure>
+            </div>
             <dl class="project-funding">
                 <div>
                     <dt>Total project budget</dt>
@@ -333,7 +367,6 @@
             <button class="find" type="button" aria-controls="publication-filters" aria-expanded="false">Search and filter</button>
         </div>
     </div>
-    <p class="intro">In 2011, my colleagues and I studied where to place sensors in <a href="#pub-C12">power grids</a>. Fifteen years later, my PhD student Revin Naufal Alief and I found ourselves asking the same question about <a href="#pub-C27">sewer networks</a>.</p>
 
     <form class="filters" id="publication-filters" hidden role="search" aria-label="Search publications">
         <label>Search<input type="search" name="query" placeholder="Title, author, venue or reference" autocomplete="off"></label>
@@ -1240,6 +1273,15 @@
 			
 		</section>
     </main>
+    <dialog id="project-viewer" aria-labelledby="figure-title" aria-describedby="figure-description">
+        <div class="image-top">
+            <h2 id="figure-title"></h2>
+            <form method="dialog"><button autofocus>Close</button></form>
+        </div>
+        <div class="canvas"><img alt=""></div>
+        <p id="figure-description"></p>
+        <div class="attribution"></div>
+    </dialog>
     <script src="scripts.js"></script>
 </body>
 </html>

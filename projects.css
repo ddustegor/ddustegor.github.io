@@ -112,6 +112,90 @@
     margin: 10px 0;
 }
 
+#research .project-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 33%;
+    align-items: start;
+    column-gap: clamp(20px, 2.1vw, 30px);
+}
+
+#research .project-copy p:last-child { margin-bottom: 0; }
+#research .project-figure { margin: 0; text-align: center; align-self: center; }
+#research .empower-ai .project-figure { margin-top: 22px; }
+#research .ddtclean .project-figure { margin: 4px auto 0; }
+#research .project-figure img { display: block; width: 100%; height: auto; }
+
+#research .open-figure {
+    display: block;
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+#research .open-figure:focus-visible,
+#project-viewer :focus-visible {
+    outline: 2px solid #185a7c;
+    outline-offset: 4px;
+}
+
+#research .project-figure figcaption {
+    margin-top: 8px;
+    font-size: .89rem;
+    line-height: 1.35;
+    color: var(--project-muted);
+}
+
+#research .credit { display: block; margin-top: 3px; }
+#research .credit a { color: #395f74; }
+
+/* Let only the DARWIN illustration fade into the right edge of the text. */
+@media (min-width: 991px) {
+    #research .darwin {
+        display: block;
+        position: relative;
+        isolation: isolate;
+        min-height: 242px;
+    }
+
+    #research .darwin .project-copy {
+        position: relative;
+        z-index: 1;
+        max-width: 66%;
+    }
+
+    #research .darwin .project-figure {
+        display: grid;
+        grid-template-rows: minmax(0, 1fr) auto;
+        position: absolute;
+        inset: 0 0 0 auto;
+        width: 35%;
+        align-self: stretch;
+    }
+
+    #research .darwin .open-figure { height: 100%; }
+    #research .darwin figcaption { margin-top: 4px; }
+    #research .darwin .credit { margin: 0 0 0 6%; }
+    #research .darwin img {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        object-fit: contain;
+        object-position: right center;
+        opacity: .8;
+        mask-image: linear-gradient(to right, #0002, #000 26%);
+    }
+}
+
+@media (max-width: 990px) {
+    #research .project-body { display: block; }
+    #research .current-project .project-figure { max-width: 410px; margin: 16px auto 8px; }
+    #research .darwin .project-figure { max-width: 270px; }
+}
+
 #research .project-funding {
     background: #f1f8fb;
     margin: 18px 0 0;
@@ -136,7 +220,7 @@
 
 /* Past projects */
 #research .past-title {
-    margin-top: 37px;
+    margin-top: 32px;
 }
 
 #research .project-group {
@@ -218,6 +302,7 @@
 }
 
 @media (max-width: 570px) {
+    #research .darwin .project-figure { max-width: 236px; }
     #research .project-funding > div { display: block; }
     #research .project-funding div + div { margin-top: 10px; }
     #research .project-meta { gap: 3px 9px; }
@@ -226,9 +311,64 @@
 }
 
 @media print {
+    #project-viewer { display: none; }
     #research .current-project,
     #research .past-projects li { break-inside: avoid; }
     #research :is(h2, h3) { break-after: avoid; }
+}
+
+/* Full-size figures and their source credits. */
+#project-viewer {
+    box-sizing: border-box;
+    width: min(1150px, 93vw);
+    max-width: 96vw;
+    max-height: 94dvh;
+    padding: 14px 22px 18px;
+    font: 1rem/1.45 Calibri, Carlito, "Segoe UI", sans-serif;
+    border: 0;
+    color: #192733;
+    background: #fff;
+    box-shadow: 0 12px 48px #0e324947;
+}
+
+#project-viewer::backdrop { background: #0b253ca8; }
+#project-viewer .image-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #bddbe9;
+}
+
+#project-viewer h2 { margin: 0; font-size: 1.22rem; }
+#project-viewer button {
+    padding: 0;
+    font: inherit;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    text-underline-offset: .18em;
+}
+
+#project-viewer :is(button, a) { color: #105f9c; text-decoration: underline; }
+#project-viewer .canvas { margin: 10px auto; overflow: auto; max-height: 68dvh; }
+#project-viewer img { display: block; width: 100%; height: auto; max-height: 67dvh; object-fit: contain; }
+#project-viewer p { margin: 0 0 2px; }
+#project-viewer .attribution { color: #3e5b6d; font-size: .94rem; }
+
+@media (max-width: 570px) {
+    #project-viewer { width: 98vw; padding: 12px; }
+    #project-viewer .canvas { max-height: 58dvh; }
+    #project-viewer img { min-width: 720px; max-height: none; }
+    #project-viewer .canvas::before {
+        content: "Scroll sideways to see the full figure";
+        display: block;
+        margin-bottom: 10px;
+        color: #37596c;
+        font-size: .87rem;
+    }
 }
 
 /* Compact lists for earlier research projects */
