@@ -1,29 +1,8 @@
 (() => {
     const page = document.getElementById('supervision');
-    const previewCount = 2;
-
-    // The full lists remain available if JavaScript is disabled.
-    for (const section of page.querySelectorAll('.unit')) {
-        const button = section.querySelector('.subhead button');
-        const projects = Array.from(section.querySelectorAll('li.entry'));
-        if (projects.length <= previewCount) continue;
-
-        function setExpanded(expanded) {
-            projects.forEach((project, index) => {
-                project.hidden = !expanded && index >= previewCount;
-            });
-            button.textContent = expanded ? 'Show fewer' : 'Show all ' + projects.length;
-            button.setAttribute('aria-expanded', String(expanded));
-        }
-
-        button.addEventListener('click', () => setExpanded(button.getAttribute('aria-expanded') !== 'true'));
-        setExpanded(false);
-        button.hidden = false;
-    }
-
-    const archive = page.querySelector('.archive');
+    const archive = page.querySelector('.past');
     const toggle = archive.querySelector('button');
-    const years = Array.from(archive.querySelectorAll('details.byyear'));
+    const years = Array.from(archive.querySelectorAll('details.year'));
     const allOpen = () => years.every(year => year.open);
     function updateLabel() {
         toggle.textContent = allOpen() ? 'Collapse all years' : 'Expand all years';

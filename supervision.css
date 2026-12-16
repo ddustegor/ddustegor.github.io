@@ -37,9 +37,9 @@
 #supervision :focus-visible { outline: 2px solid #16577d; outline-offset: 3px; }
 #supervision summary { list-style: none; }
 #supervision summary::-webkit-details-marker { display: none; }
-#supervision p { text-wrap: pretty; }
+#supervision p, #supervision .body { text-wrap: pretty; }
 #supervision ul { list-style: none; }
-#supervision .head {
+#supervision #phd, #supervision .heading {
     display: flex;
     align-items: baseline;
     gap: 8px 18px;
@@ -48,15 +48,15 @@
     padding-bottom: 8px;
     border-bottom: 2px solid var(--rule);
 }
-#supervision .head a { color: var(--blue); }
-#supervision .head button { font-size: 1rem; flex-shrink: 0; }
+#supervision .heading button { font-size: 1rem; flex-shrink: 0; }
 #supervision .profile {
     display: grid;
     align-items: baseline;
-    grid-template-columns: 212px minmax(0,1fr);
-    gap: 20px;
-    padding: 17px 0 16px;
+    grid-template-columns: 202px minmax(0,1fr);
+    gap: 18px;
+    padding: 15px 0;
 }
+#supervision .profile + .profile { border-top: 1px solid var(--line); padding-bottom: 6px; }
 #supervision .who p { margin-top: 4px; color: var(--muted); font-size: 1rem; }
 #supervision .research { border-left: 2px solid var(--line); padding-left: 22px; max-width: 90ch; }
 #supervision .thesis { margin-top: 4px; font-size: 1rem; color: var(--muted); }
@@ -70,96 +70,90 @@
 #supervision .thesis p { margin: 4px 0; font-style: italic; max-width: 80ch; }
 #supervision .thesis summary:before { content: '+'; display: inline-block; width: 15px; text-align: left; }
 #supervision .thesis[open] summary:before { content: '−'; }
-#supervision .subhead {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 10px;
-    padding-bottom: 5px;
-    border-bottom: 1px solid var(--line);
-    margin-bottom: 7px;
-}
-#supervision .subhead h3 { color: #253d4a; font-size: 1.08rem; }
-#supervision .subhead button { font-size: 1rem; flex-shrink: 0; }
-#supervision [hidden] { display: none !important; }
-#supervision .unit + .unit .head, #supervision .archive .head { margin-top: 31px; }
-#supervision .entry {
-    display: grid;
-    align-items: baseline;
-    grid-template-columns: 212px minmax(0,1fr);
-    gap: 20px;
-    line-height: 1.35;
-    padding: 6px 0;
-}
-#supervision .key { color: var(--muted); font-size: .985rem; line-height: 1.43; }
-#supervision .key .date { font-variant-numeric: tabular-nums; color: #36586b; }
-#supervision .key .kind { display: block; color: var(--muted); font-size: .94rem; }
-#supervision .body { padding-left: 24px; }
-#supervision .body strong { font-weight: 600; }
-#supervision .body .dot { color: #648092; padding: 0 2px; }
-#supervision .body .note { color: var(--muted); font-size: .97rem; font-style: italic; }
-#supervision .repo { font-size: .94rem; white-space: nowrap; }
-#supervision .byyear { border-bottom: 1px solid var(--line); }
-#supervision .byyear > summary {
+#supervision .year { border-bottom: 1px solid var(--line); }
+#supervision .year > summary {
     display: flex;
     align-items: baseline;
-    list-style: none;
     gap: 18px;
-    padding: 10px 8px 10px 0;
+    padding: 10px 10px 10px 0;
     color: var(--blue);
-    font-size: 1.14rem;
+    font-size: 1.17rem;
     line-height: 1.32;
     font-weight: 600;
 }
-#supervision .byyear > summary:after { content: "+"; font: 1.3rem/1 var(--font); align-self: center; }
-#supervision .byyear[open] > summary:after { content: "−"; }
-#supervision .byyear > summary:hover, #supervision .byyear[open] > summary { background: var(--pale); }
-#supervision .byyear[open] > summary { padding-left: 10px; }
-#supervision .byyear > summary small {
-    font-size: .97rem;
+#supervision .year > summary:after { content: "+"; font: 1.3rem/1 var(--font); align-self: center; }
+#supervision .year[open] > summary:after { content: "−"; }
+#supervision .year > summary:hover, #supervision .year[open] > summary { background: var(--pale); }
+#supervision .year[open] > summary { padding-left: 11px; border-bottom: 1px solid var(--line); }
+#supervision .year > summary small {
+    font-size: .98rem;
     margin-left: auto;
     white-space: nowrap;
     color: var(--muted);
     font-weight: 400;
 }
-#supervision .byyear ul { padding: 9px 0; }
-#supervision .byyear .entry + .entry { padding-top: 8px; }
+#supervision .course {
+    display: grid;
+    align-items: baseline;
+    grid-template-columns: 202px minmax(0,1fr);
+    gap: 18px;
+    padding: 13px 0;
+}
+#supervision .course + .course { border-top: 1px solid #dfebf1; }
+#supervision .course h3 { color: #36586b; line-height: 1.35; font-size: 1.03rem; }
+#supervision .entry {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 19px;
+    line-height: 1.36;
+}
+#supervision .entry + .entry { margin-top: 10px; }
+#supervision .body strong { font-weight: 600; }
+#supervision .body .dot { color: #648092; padding: 0 2px; }
+#supervision .body .note { color: var(--muted); font-size: .98rem; font-style: italic; margin-top: 2px; }
+#supervision .repo { font-size: .94rem; white-space: nowrap; }
+#supervision .credit { white-space: nowrap; color: var(--muted); font-size: .96rem; }
+#supervision .credit a {
+    color: var(--blue);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #9bbfce;
+    text-underline-offset: .17em;
+}
+#supervision .credit a:hover { text-decoration-color: currentColor; }
 #supervision .back { display: inline-block; margin-top: 22px; font-size: 1rem; }
 
 @media(min-width:701px) and (max-width:925px){
-    #supervision .profile, #supervision .entry { grid-template-columns: 182px minmax(0,1fr); gap: 14px; }
+    #supervision .profile, #supervision .course { grid-template-columns: 165px minmax(0,1fr); gap: 14px; }
     #supervision .research { padding-left: 14px; }
-    #supervision .body { padding-left: 16px; }
+    #supervision .entry { display: block; }
+    #supervision .credit { display: block; margin-top: 2px; }
 }
 
 @media(max-width:700px){
     #supervision { padding: 4px 0 20px; }
     #supervision h1 { font-size: 1.83rem; }
     #supervision h2 { font-size: 1.32rem; text-wrap: pretty; }
-    #supervision .head, #supervision .unit + .unit .head, #supervision .archive .head {
-        margin-top: 24px;
-        flex-wrap: wrap;
-    }
+    #supervision #phd, #supervision .heading { margin-top: 24px; flex-wrap: wrap; }
     #supervision .profile { display: block; padding: 13px 0 16px; }
-    #supervision .who { display: flex; align-items: baseline; flex-wrap: wrap; gap: 1px 12px; }
-    #supervision .who p { margin: 0; font-size: .95rem; }
+    #supervision .who { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; }
+    #supervision .who p { margin: 0; font-size: .96rem; }
     #supervision .research { border: 0; padding: 0; margin-top: 8px; }
-    #supervision .body { padding: 0; }
-    #supervision .entry { display: flex; flex-direction: column; align-items: stretch; gap: 3px; padding: 7px 0 8px; }
-    #supervision .key { font-size: .94rem; order: 2; }
-    #supervision .key .kind { display: inline; }
-    #supervision .key .kind:before { content: " · "; }
-    #supervision .subhead { margin: 0 0 4px; flex-wrap: wrap; }
-    #supervision .subhead h3 { font-size: 1.06rem; }
-    #supervision .subhead button, #supervision .head button { font-size: .96rem; }
-    #supervision .byyear > summary { gap: 10px; padding-block: 12px; padding-right: 2px; }
-    #supervision .byyear ul { padding-top: 3px; }
+    #supervision .heading button { font-size: .96rem; }
+    #supervision .year > summary { gap: 10px; padding-block: 12px; padding-right: 2px; }
+    #supervision .year > summary small { font-size: .94rem; }
+    #supervision .course { display: block; padding: 13px 0; }
+    #supervision .course h3 { margin-bottom: 8px; }
+    #supervision .course h3 br { display: none; }
+    #supervision .entry { display: block; }
+    #supervision .entry + .entry { margin-top: 13px; }
+    #supervision .credit { display: block; margin-top: 2px; }
 }
 
 @media print{
     #supervision button, #supervision .back { display: none; }
-    #supervision .entry[hidden] { display: grid !important; }
-    #supervision summary { break-after: avoid; }
     #supervision details::details-content { content-visibility: visible; }
     #supervision li, #supervision .profile { break-inside: avoid; }
+    #supervision summary, #supervision h3 { break-after: avoid; }
 }
